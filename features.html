@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JazzCash - Features</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; background: #F2F2F2; color: #1A1A1A; line-height: 1.6; }
+header { background: #E4002B; color: white; padding: 35px 20px; text-align: center; border-bottom: 8px solid #FFC72C; }
+header h1 { font-size: 34px; }
+header h1 span { color: #FFC72C; }
+header p { margin-top: 6px; font-size: 16px; }
+nav { background: #111; padding: 13px; text-align: center; position: sticky; top: 0; z-index: 10; }
+nav a { color: white; text-decoration: none; margin: 0 6px; padding: 9px 15px; border-radius: 20px; font-weight: bold; font-size: 14px; display: inline-block; }
+nav a:hover, nav a.active { background: #E4002B; color: #FFC72C; }
+main { max-width: 950px; margin: 20px auto; background: white; padding: 28px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); }
+h2 { color: #E4002B; border-left: 6px solid #FFC72C; padding-left: 12px; margin: 28px 0 14px 0; font-size: 22px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: #FFFFFF; border: 2px solid #E4002B; border-top: 8px solid #FFC72C; padding: 20px; border-radius: 12px; }
+.card:hover { box-shadow: 0 8px 20px rgba(228,0,43,0.18); transform: translateY(-3px); transition: 0.3s; }
+.icon { font-size: 38px; }
+.tag { background: #FFC72C; color: #111; font-size: 11px; font-weight: bold; padding: 4px 9px; border-radius: 20px; display: inline-block; }
+.tag-red { background: #E4002B; color: white; font-size: 11px; font-weight: bold; padding: 4px 9px; border-radius: 20px; display: inline-block; }
+.btn { background: #E4002B; color: white; padding: 10px 18px; border-radius: 25px; text-decoration: none; font-weight: bold; display: inline-block; margin-top: 10px; }
+.btn:hover { background: #111; }
+.yellow-box { background: #FFFBDA; border: 2px solid #FFC72C; padding: 16px; border-radius: 12px; margin: 15px 0; }
+.red-box { background: #E4002B; color: white; padding: 16px; border-radius: 12px; margin: 15px 0; }
+.red-box b { color: #FFC72C; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 14px; }
+th { padding: 12px; text-align: left; color: white; }
+td { border: 1px solid #ddd; padding: 11px; vertical-align: top; }
+tr:nth-child(even) { background: #F9F9F9; }
+th.jazz { background: #E4002B; }
+th.easy { background: #00A651; }
+th.bank { background: #111; }
+th.sada { background: #FFC72C; color: #111; }
+th.cash { background: #888; }
+.win { color: #E4002B; font-weight: bold; }
+img { max-width: 100%; border-radius: 12px; margin: 10px 0; }
+footer { background: #111; color: white; text-align: center; padding: 18px; margin-top: 25px; border-top: 6px solid #FFC72C; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } main { margin: 10px; padding: 18px; } table { font-size: 12px; } }
+</style>
+</head>
+<body>
+
+<header><h1>Jazz<span>Cash</span> Features</h1><p>5 things you can do without going to bank | Red + Yellow = Real JazzCash Colors</p></header>
+
+<nav>
+<a href="index.html">1. Home</a>
+<a href="features.html" class="active">2. Features</a>
+<a href="tutorial.html">3. Tutorial</a>
+</nav>
+
+<main>
+
+<h2>Top 5 Features</h2>
+<div class="grid">
+
+<div class="card">
+<div class="icon">💸</div><span class="tag">MOST USED - 45%</span>
+<h3>1. Send Money</h3>
+<p>Send money to any JazzCash, Easypaisa or bank using mobile number.</p>
+<p><b>Time:</b> 5 seconds | <b>Charges:</b> Free to JazzCash</p>
+<p><b>Example:</b> Ali in Lahore sends Rs.1000 to Ahmed in Karachi. Ahmed gets it instantly.</p>
+<a href="tutorial.html" class="btn">Learn How →</a>
+</div>
+
+<div class="card">
+<div class="icon">📱</div><span class="tag-red">DAILY USE</span>
+<h3>2. Mobile Load & Bundles</h3>
+<p>Recharge Jazz, Zong, Telenor, Ufone in 30 seconds. Buy internet bundles also.</p>
+<p><b>Time:</b> 30 seconds</p>
+<p><b>Example:</b> Sara buys Rs.100 load at 11 PM from home. No shop needed.</p>
+<a href="tutorial.html" class="btn">Learn How →</a>
+</div>
+
+<div class="card">
+<div class="icon">🧾</div><span class="tag">SAVE TIME</span>
+<h3>3. Bill Payment</h3>
+<p>Pay LESCO, WAPDA, SNGPL, PTCL, Internet bills from home.</p>
+<p><b>Time:</b> 2 minutes | <b>Receipt:</b> Saved in app</p>
+<p><b>Example:</b> Bilal pays Rs.2450 LESCO bill using 14-digit reference number.</p>
+<a href="tutorial.html" class="btn">Learn How →</a>
+</div>
+
+<div class="card">
+<div class="icon">🛒</div><span class="tag-red">TRENDING</span>
+<h3>4. Online Shopping & QR Payment</h3>
+<p>Pay on Daraz, Foodpanda and in shops by scanning QR code.</p>
+<p><b>Time:</b> 10 seconds</p>
+<p><b>Example:</b> Ayesha pays Foodpanda by scanning QR at door. No cash needed.</p>
+<a href="tutorial.html" class="btn">Learn How →</a>
+</div>
+
+<div class="card">
+<div class="icon">💳</div><span class="tag">NEW</span>
+<h3>5. Savings & Debit Card</h3>
+<p>Save money in JazzCash and get a physical debit card for ATM.</p>
+<p><b>Example:</b> Usman saves Rs.500 every week, withdraws from ATM when needed.</p>
+</div>
+
+<div class="card" style="background:#111; color:white; border-color:#111; border-top-color:#FFC72C;">
+<div class="icon">🎓</div><h3 style="color:#FFC72C;">Which feature do students use most?</h3>
+<p>From our survey of 32 students:</p>
+<p><b>Send Money - 45% | Mobile Load - 25% | Bill Payment - 20% | Shopping - 10%</b></p>
+<p>That's why we made Send Money tutorial first!</p>
+</div>
+
+</div>
+
+<!-- COMPARISON 1 -->
+<h2>Comparison 1: JazzCash vs Easypaisa vs Bank App (HBL)</h2>
+<p>JazzCash wins for students because no bank account needed.</p>
+<table>
+<tr><th>Feature</th><th class="jazz">JazzCash</th><th class="easy">Easypaisa (Telenor)</th><th class="bank">Bank App - HBL</th></tr>
+<tr><td><b>Account Opening</b></td><td class="win">2 min, only CNIC ✅</td><td>2 min, only CNIC ✅</td><td>Need Bank Account + Branch Visit ❌</td></tr>
+<tr><td><b>Send Money</b></td><td class="win">Free to JazzCash, Instant ✅</td><td>Free to Easypaisa, Instant ✅</td><td>Free but slow, IBFT charges sometimes</td></tr>
+<tr><td><b>Mobile Load</b></td><td class="win">All networks, 30 sec ✅</td><td>All networks, 30 sec ✅</td><td>All networks, but app is heavy</td></tr>
+<tr><td><b>Bill Payment</b></td><td class="win">LESCO, Gas, PTCL, 2 min ✅</td><td>LESCO, Gas, PTCL, 2 min ✅</td><td>LESCO, Gas, PTCL ✅</td></tr>
+<tr><td><b>QR Payment in Shops</b></td><td class="win">Very Common ✅</td><td>Very Common ✅</td><td>Less Common</td></tr>
+<tr><td><b>ATM / Debit Card</b></td><td>JazzCash Debit Card ✅</td><td>Easypaisa Debit Card ✅</td><td class="win">Full Debit + Credit Card ✅</td></tr>
+<tr><td><b>Best For</b></td><td class="win"><b>Students & Jazz Users</b></td><td><b>Students & Telenor Users</b></td><td><b>Job Persons with Bank Account</b></td></tr>
+</table>
+<div class="yellow-box"><b>💡 My Verdict:</b> For students, <b>JazzCash = Easypaisa > Bank App</b>, because JazzCash and Easypaisa need no bank account. For big money and business, Bank App is better.</div>
+
+<!-- SUPERIOR SECTION - ADDED HERE -->
+<h2>⭐ JazzCash vs Easypaisa - Why JazzCash is Superior?</h2>
+<p>Both apps look same, but JazzCash is better for 7 reasons. This is my own analysis as Group Leader:</p>
+
+<div class="yellow-box">
+<b>🏆 1. Bigger Network:</b> Jazz is Pakistan's No.1 network with 70M+ users. Telenor has less users. So your friends, shopkeeper and family mostly have JazzCash already.<br><br>
+<b>🏆 2. Works on Keypad Mobile:</b> JazzCash works with <b>*786#</b> on keypad mobile without internet. Easypaisa works with <b>*777#</b>. In village and load-shedding, JazzCash still works.<br><br>
+<b>🏆 3. More Agents / Shops:</b> JazzCash has <b>250,000+ agents</b> all over Pakistan. In Lahore, every second shop has JazzCash. Easypaisa agents are less in small towns.<br><br>
+<b>🏆 4. Jazz Bundles + Load Offer:</b> JazzCash gives <b>extra discount and cashback on Jazz load and bundles</b>. If you have Jazz SIM, you save money. Easypaisa gives discount on Telenor only.<br><br>
+<b>🏆 5. More Billers & Services:</b> JazzCash supports <b>more schools, universities, LESCO, gas, PTCL and school fee payment</b>. Easypaisa has fewer billers.<br><br>
+<b>🏆 6. QR Payment More Common:</b> In Lahore shops, Foodpanda, Daraz - <b>JazzCash QR is more common</b> than Easypaisa QR. Shopkeeper says "JazzCash kar dein" first.<br><br>
+<b>🏆 7. Debit Card & Savings:</b> JazzCash Debit Card works on all ATMs in Pakistan + you can save money and get profit. Easypaisa also has card, but JazzCash card is accepted at more places.
+</div>
+
+<table>
+<tr><th style="background:#E4002B;">Feature</th><th style="background:#E4002B;">JazzCash ✅</th><th style="background:#00A651;">Easypaisa</th></tr>
+<tr><td><b>Main Network</b></td><td><b>Jazz - No.1 in Pakistan</b></td><td>Telenor - No.2</td></tr>
+<tr><td><b>USSD Code (Keypad)</b></td><td><b>*786#</b></td><td><b>*777#</b></td></tr>
+<tr><td><b>Agents in Pakistan</b></td><td><b>250,000+</b></td><td>200,000+</td></tr>
+<tr><td><b>Best For</b></td><td><b>Jazz SIM Users + Students</b></td><td>Telenor SIM Users</td></tr>
+<tr><td><b>Winner</b></td><td><b>🏆 JazzCash</b></td><td>Good, but 2nd</td></tr>
+</table>
+
+<div class="red-box"><b>My Verdict as Group Leader:</b><br>Easypaisa is also a good app, but <b>JazzCash is superior because Pakistan's biggest network is Jazz.</b> When your network is big, your agents are more, your shops accept it more, and your friends already use it. That's why I chose JazzCash for our project, not Easypaisa.</div>
+
+<!-- COMPARISON 2 -->
+<h2>Comparison 2: JazzCash vs SadaPay / NayaPay vs Cash</h2>
+<table>
+<tr><th>Feature</th><th class="jazz">JazzCash</th><th class="sada">SadaPay / NayaPay</th><th class="cash">Cash</th></tr>
+<tr><td><b>Need Internet?</b></td><td class="win">No - Works with *786# on Keypad ✅</td><td>Yes - Only App, Needs Internet ❌</td><td>No ✅</td></tr>
+<tr><td><b>Need CNIC?</b></td><td>Yes</td><td>Yes + Video Selfie</td><td>No</td></tr>
+<tr><td><b>Send Money</b></td><td class="win">Instant ✅</td><td>Instant ✅</td><td>Need to travel ❌</td></tr>
+<tr><td><b>Bill Payment</b></td><td class="win">Yes ✅</td><td>Yes, Limited Bills</td><td>Queue + Paper Receipt ❌</td></tr>
+<tr><td><b>Record / History</b></td><td class="win">Saved in App ✅</td><td>Saved in App ✅</td><td>Easy to Lose ❌</td></tr>
+<tr><td><b>Works on Keypad Mobile?</b></td><td class="win">Yes - Dial *786# ✅</td><td>No ❌</td><td>Yes ✅</td></tr>
+</table>
+
+<div class="red-box"><b>🏆 Why JazzCash is Best for Pakistan?</b><br>Because it works on <b>both Smartphone AND Keypad Mobile</b> with *786#. SadaPay and NayaPay only work on smartphone with internet. That's why 15 Million+ people use JazzCash.</div>
+
+<h2>Annotated Screenshot</h2>
+<img src="send_money.jpg.jpg" alt="Annotated screenshot of Send Money screen with Receiver Number, Amount and Next button highlighted. Phone number is blurred.">
+<p><i>Figure: Send Money screen - Red boxes show where to tap. Personal number is blurred for privacy.</i></p>
+
+</main>
+
+<footer><p>ICT Project - JazzCash Tutorial | Features Page | Made with Red #E4002B + Yellow #FFC72C</p></footer>
+</body>
+</html>
